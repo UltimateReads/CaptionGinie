@@ -1,0 +1,29 @@
+export interface Captions {
+  instagram: string;
+  whatsapp: string;
+  facebook: string;
+  linkedin: string;
+  fun: string;
+}
+
+export type CaptionPlatform = keyof Captions;
+
+export interface GeneratedContent {
+  captions: Captions;
+  imageUrl: string;
+}
+
+export interface User {
+  id: string;
+  email: string;
+  name: string;
+  picture: string;
+}
+
+export const ADMIN_EMAIL = "arvind36209@gmail.com";
+export const CREDITS_PER_GEN = 10;
+export const MONTHLY_CREDITS = 100;
+
+// TODO: Replace with your actual Google Client ID from Google Cloud Console
+// https://console.cloud.google.com/apis/credentials
+export const GOOGLE_CLIENT_ID = "YOUR_GOOGLE_CLIENT_ID_HERE";
