@@ -26,4 +26,4 @@ export const MONTHLY_CREDITS = 100;
 
 // TODO: Replace with your actual Google Client ID from Google Cloud Console
 // https://console.cloud.google.com/apis/credentials
-export const GOOGLE_CLIENT_ID = "YOUR_GOOGLE_CLIENT_ID_HERE";
+export const GOOGLE_CLIENT_ID = "277987295630-fsnb0g9ccl2i5imn1h8tk3o7rb015pl3.apps.googleusercontent.com";

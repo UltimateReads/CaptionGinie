@@ -14,12 +14,6 @@ const AuthModal: React.FC<AuthModalProps> = ({ onLogin, isLoading: externalLoadi
   const [isReady, setIsReady] = useState(false);
 
   useEffect(() => {
-    // Check if client ID is set
-    if (GOOGLE_CLIENT_ID === "YOUR_GOOGLE_CLIENT_ID_HERE") {
-        setError("Missing Google Client ID. Please update types.ts.");
-        return;
-    }
-
     // Wait for Google Script to load
     const checkGoogleScript = setInterval(() => {
       if (window.google && window.google.accounts) {
@@ -44,11 +38,6 @@ const AuthModal: React.FC<AuthModalProps> = ({ onLogin, isLoading: externalLoadi
   }, [onLogin]);
 
   const handleGoogleClick = () => {
-    if (error && error.includes("Missing Google Client ID")) {
-        alert("You need to add a Google Client ID in types.ts for this to work.");
-        return;
-    }
-    
     if (!isReady) {
         // Fallback for slow script load
         return;
